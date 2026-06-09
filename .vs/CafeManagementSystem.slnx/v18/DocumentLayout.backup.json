@@ -1,0 +1,682 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\cashierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\cashierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\customerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\customerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\cashierwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\cashierwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\salesreportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\salesreportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\viewmodels\\manageusersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\viewmodels\\manageusersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\customerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\customerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\cashierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\cashierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminpages\\manageuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminpages\\manageuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminpages\\manageuserspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminpages\\manageuserspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminpages\\salesreportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminpages\\salesreportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\helpers\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\helpers\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minwu\\AppData\\Local\\Temp\\buwozpk5..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\models\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\models\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|c:\\users\\minwu\\onedrive\\desktop\\project\\c#projects\\cafemanagementsystem\\cafemanagementsystem\\views\\adminpages\\salesreportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1F0A4E0-361E-2D07-1990-87A61C0D587E}|CafeManagementSystem\\CafeManagementSystem.csproj|solutionrelative:cafemanagementsystem\\views\\adminpages\\salesreportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\User.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:37:56.563Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\CustomerViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\CustomerViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\CustomerViewModel.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:55:07.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\MainWindow.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T06:29:57.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\AuthService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T10:29:34.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\AdminViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\AdminViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\AdminViewModel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAQwO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:22:23.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\PaymentService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Services\\PaymentService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T10:19:52.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAwwFcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T11:02:41.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:29:55.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\UserService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Services\\UserService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwDMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T09:48:43.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\ProductService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Services\\ProductService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA+wEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T10:06:30.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Enums\\UserRole.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:41:14.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:42:02.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Interfaces\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:42:18.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CashierViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\CashierViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\CashierViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\CashierViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\CashierViewModel.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAUwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:41:06.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminWindow.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T12:22:12.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CustomerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\CustomerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CustomerWindow.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\CustomerWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswB4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:56:45.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CashierWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CashierWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\CashierWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CashierWindow.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\CashierWindow.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:43:44.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SalesReportsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\SalesReportsViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\SalesReportsViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\SalesReportsViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\SalesReportsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:12:36.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManageUsersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\ManageUsersViewModel.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\ViewModels\\ManageUsersViewModel.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\ViewModels\\ManageUsersViewModel.cs",
+              "RelativeToolTip": "CafeManagementSystem\\ViewModels\\ManageUsersViewModel.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAQwBwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:15:23.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Services\\OrderService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Services\\OrderService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwFgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T10:09:32.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Admin.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:38:33.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Product.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:39:36.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Helpers\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T10:52:57.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CustomerWindow.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\CustomerWindow.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CustomerWindow.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\CustomerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T12:23:05.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:33:46.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CashierWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CashierWindow.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\CashierWindow.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\CashierWindow.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\CashierWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T12:22:37.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ManageUsersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:21:05.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ManageUsersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminPages\\ManageUsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T09:02:03.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SalesReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:15:54.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:50:07.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\DbConnection.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Helpers\\DbConnection.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Helpers\\DbConnection.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Helpers\\DbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T09:19:21.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:40:58.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Payment.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Payment.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:40:13.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\OrderItem.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:40:01.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Order.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:39:48.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:41:50.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "buwozpk5..sql",
+              "DocumentMoniker": "C:\\Users\\minwu\\AppData\\Local\\Temp\\buwozpk5..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\buwozpk5..sql",
+              "ToolTip": "C:\\Users\\minwu\\AppData\\Local\\Temp\\buwozpk5..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\buwozpk5..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-27T18:02:35.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Customer.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:39:20.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Cashier.cs",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Cashier.cs",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Models\\Cashier.cs",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Models\\Cashier.cs",
+              "RelativeToolTip": "CafeManagementSystem\\Models\\Cashier.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:39:02.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SalesReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml",
+              "RelativeDocumentMoniker": "CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml",
+              "RelativeToolTip": "CafeManagementSystem\\Views\\AdminPages\\SalesReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T10:11:49.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\minwu\\OneDrive\\Desktop\\project\\c#projects\\CafeManagementSystem\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-26T08:28:41.65Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
